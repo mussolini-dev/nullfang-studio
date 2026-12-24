@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Nullfang Studio: a wolf holding the studio name in its jaws" src="./assets/banner.svg"></a>
+<a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Echo PT-BR by Nullfang: the Echo cast posing together" src="./assets/96674bb2-c2aa-4767-ab79-a6c46408a4a4.png"></a>
 
 <h1>We localize furry visual novels.<br>Stories with teeth.</h1>
 
