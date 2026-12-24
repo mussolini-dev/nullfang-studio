@@ -18,7 +18,7 @@ W, PAD = 900, 40
 MARK = "M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z"
 
 TEXT = {
-    "README.md": {
+    "README.en.md": {
         "lang": "en",
         "empty": "No translations announced yet. The first one will show up here.",
         "translated": "Translated", "reviewed": "Reviewed",
@@ -30,7 +30,7 @@ TEXT = {
         "version": "Game version {v}", "updated": "Updated on {d}",
         "alt": "{t}% translated", "alt_review": ", {r}% reviewed",
     },
-    "README.pt-BR.md": {
+    "README.md": {
         "lang": "pt",
         "empty": "Nenhuma tradução anunciada ainda. A primeira vai aparecer aqui.",
         "translated": "Traduzido", "reviewed": "Revisado",
