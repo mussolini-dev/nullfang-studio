@@ -1,2 +1,2 @@
 # nullfang-studio
-NULLFANG STUDIO | Dark furry visual novels and localization. Stories with teeth.
+NULLFANG STUDIO | Furry visual novel localization. Stories with teeth.
