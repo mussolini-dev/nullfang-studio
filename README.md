@@ -2,7 +2,12 @@
 
 <a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Echo PT-BR by Nullfang: the Echo cast posing together" src="./assets/96674bb2-c2aa-4767-ab79-a6c46408a4a4.png"></a>
 
-<h1>We localize furry visual novels.<br>Stories with teeth.</h1>
+<h1>Echo PT-BR<br>Echo in Brazilian Portuguese</h1>
+
+A fan translation of **[Echo](https://echoproject.itch.io/echo)**, the horror visual novel by **[Echo Project](https://echoproject.itch.io)**.<br>Made by **Nullfang**. Stories with teeth.
+
+<img alt="text: translated" src="https://img.shields.io/badge/text-translated-FF3B1F?style=for-the-badge&labelColor=0B090C"> <img alt="language: pt-BR" src="https://img.shields.io/badge/language-pt--BR-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="game: v1.01" src="https://img.shields.io/badge/game-v1.01-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="age: 18+" src="https://img.shields.io/badge/age-18%2B-A8606A?style=for-the-badge&labelColor=0B090C">
+
 
 <a href="https://mussolini-dev.github.io/nullfang-studio/"><img height="56" alt="Visit the site" src="./assets/site-en.svg"></a>
 &nbsp;
@@ -14,7 +19,56 @@
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
-## Projects
+**[About the game](#about-the-game)** · **[Routes](#routes)** · **[Characters](#characters)** · **[Progress](#translation-progress)** · **[Installation](#installation)** · **[Questions](#questions)** · **[Help out](#help-out)** · **[Rights](#rights)**
+
+## About the game
+
+Echo is a small, isolated town in the desert of the American Southwest. Chase, an otter who grew up there, goes back over spring break to work on a college project and see his childhood friends.
+
+The reunion stirs up memories the group would rather leave alone. As old wounds reopen, the town starts to change around them, and it gets harder to tell fear from what is real.
+
+It is a psychological horror story about friendship, guilt and memory. It takes its time, lets you know each of them, and changes a lot with the route you choose.
+
+| Game details | |
+| :-- | :-- |
+| **Developer** | [Echo Project](https://echoproject.itch.io) |
+| **Genre** | Visual novel, psychological horror, drama, mystery |
+| **Game platforms** | Windows, macOS, Linux and Android |
+| **Engine** | Ren'Py |
+| **Original language** | English |
+| **Translated version** | 1.01 |
+| **Age rating** | 18+ |
+| **Where to get it** | [Official itch.io page](https://echoproject.itch.io/echo) |
+
+> [!WARNING]
+> **For players aged 18 and over.** The game has violence, torture, drug use and harsh language. If this is not a good time for you, leave it for later.
+
+## Routes
+
+The story opens with a shared introduction and splits into five routes, one for each of Chase's friends. Side stories round out the game.
+
+<div align="center">
+
+<img width="32%" alt="Chase (Intro)" src="./assets/rotas/prologo.svg"> <img width="32%" alt="Carl" src="./assets/rotas/carl.svg"> <img width="32%" alt="Leo" src="./assets/rotas/leo.svg">
+
+<img width="32%" alt="TJ" src="./assets/rotas/tj.svg"> <img width="32%" alt="Flynn" src="./assets/rotas/flynn.svg"> <img width="32%" alt="Jenna" src="./assets/rotas/jenna.svg">
+
+</div>
+
+## Characters
+
+| Character | Species | Who they are |
+| :-- | :-- | :-- |
+| **Chase** | Otter | The protagonist. A journalism student who returns to Echo for a college project |
+| **Carl** | Ram | A childhood friend who still lives in Echo, in his family's big house |
+| **Leo** | Wolf | One of Chase's first friends, with whom he has an unresolved past |
+| **TJ** | Lynx | The gentlest of the group, the one the others tend to protect |
+| **Flynn** | Gila monster | Blunt, with no patience for pretending everything is fine |
+| **Jenna** | Fennec fox | The level head of the group and one of Chase's first friends |
+
+<img width="100%" alt="" src="./assets/teeth.svg">
+
+## Translation progress
 
 <!-- PROJECTS -->
 
@@ -155,20 +209,81 @@ Complete Brazilian Portuguese translation of Echo. The Intro, TJ's route from Mo
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
+## Installation
+
+The patch has no public download yet. When it is out, it will be in [Releases](https://github.com/mussolini-dev/nullfang-studio/releases), with the steps here.
+
+You will need the original game, **version 1.01**. Always get it from the [official page](https://echoproject.itch.io/echo).
+
+> [!TIP]
+> To get notified, click **Watch** at the top of the page, choose **Custom** and tick **Releases**.
+
+## Questions
+
+<details>
+<summary><b>Is this translation official?</b></summary>
+<br>
+
+No. It is a fan project with no ties to Echo Project.
+
+</details>
+
+<details>
+<summary><b>Is the whole game translated?</b></summary>
+<br>
+
+The text of every route and side story is translated. A small part of the images is left, as the [progress](#translation-progress) shows.
+
+</details>
+
+<details>
+<summary><b>When is the patch out?</b></summary>
+<br>
+
+There is no date yet.
+
+</details>
+
+<details>
+<summary><b>Do I need the original game?</b></summary>
+<br>
+
+Yes, version 1.01. Get it from the [official page](https://echoproject.itch.io/echo).
+
+</details>
+
+<details>
+<summary><b>Who translated each part?</b></summary>
+<br>
+
+The table for each route has a **Text by** column with the name of the group. Part of the work is by [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR), used under their license.
+
+</details>
+
+<details>
+<summary><b>How do I support the creators?</b></summary>
+<br>
+
+Through the [Echo Project Patreon](https://www.patreon.com/EchoGame).
+
+</details>
+
+<img width="100%" alt="" src="./assets/teeth.svg">
+
 ## Members
 
 | Member | Role |
 | :-- | :-- |
 | [Mussolini](https://github.com/mussolini-dev) | Founder. Direction and localization |
 
-## Found a mistake?
+## Help out
 
-A typo, a strange line or a broken link: [open an issue](https://github.com/mussolini-dev/nullfang-studio/issues/new) and say where it is. A screenshot helps.
+- **Found a mistake?** [Open an issue](https://github.com/mussolini-dev/nullfang-studio/issues/new) with the route, the line and a screenshot if you have one.
+- **Want to proofread?** Open an issue about your experience and the routes you have played.
+- **Want more people to find it?** Leave a star on the repository.
 
----
+## Rights
 
-<div align="center">
+**Echo**, its characters, its story and its art belong to [Echo Project](https://echoproject.itch.io). This is a non-profit fan translation.
 
-All works belong to their respective creators.
-
-</div>
+The parts by Kurage Studio are under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license. The landscapes in [Routes](#routes) are original illustrations by Nullfang.

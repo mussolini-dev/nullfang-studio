@@ -2,7 +2,12 @@
 
 <a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Echo PT-BR da Nullfang: o elenco de Echo posando junto" src="./assets/96674bb2-c2aa-4767-ab79-a6c46408a4a4.png"></a>
 
-<h1>Traduzimos visual novels furry.<br>Histórias com dentes.</h1>
+<h1>Echo PT-BR<br>Tradução de Echo para português brasileiro</h1>
+
+Tradução de fã da visual novel de terror **[Echo](https://echoproject.itch.io/echo)**, do **[Echo Project](https://echoproject.itch.io)**.<br>Feita pela **Nullfang**. Histórias com dentes.
+
+<img alt="texto: traduzido" src="https://img.shields.io/badge/texto-traduzido-FF3B1F?style=for-the-badge&labelColor=0B090C"> <img alt="idioma: pt-BR" src="https://img.shields.io/badge/idioma-pt--BR-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="jogo: v1.01" src="https://img.shields.io/badge/jogo-v1.01-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="idade: 18+" src="https://img.shields.io/badge/idade-18%2B-A8606A?style=for-the-badge&labelColor=0B090C">
+
 
 <a href="https://mussolini-dev.github.io/nullfang-studio/"><img height="56" alt="Visitar o site" src="./assets/site-pt.svg"></a>
 &nbsp;
@@ -14,7 +19,56 @@
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
-## Projetos
+**[Sobre o jogo](#sobre-o-jogo)** · **[Rotas](#rotas)** · **[Personagens](#personagens)** · **[Progresso](#progresso-da-tradução)** · **[Instalação](#instalação)** · **[Dúvidas](#dúvidas)** · **[Como ajudar](#como-ajudar)** · **[Direitos](#direitos)**
+
+## Sobre o jogo
+
+Echo é uma cidade pequena e isolada no deserto do sudoeste dos Estados Unidos. Chase, uma lontra que cresceu lá, volta nas férias de primavera para fazer um trabalho da faculdade e rever os amigos de infância.
+
+O reencontro mexe com lembranças que o grupo preferia deixar quietas. Enquanto as velhas mágoas voltam, a cidade começa a mudar em volta deles, e fica cada vez mais difícil separar o medo do que é real.
+
+É um terror psicológico sobre amizade, culpa e memória. A história avança devagar, dá tempo de conhecer cada um e muda bastante conforme a rota escolhida.
+
+| Ficha técnica | |
+| :-- | :-- |
+| **Desenvolvedora** | [Echo Project](https://echoproject.itch.io) |
+| **Gênero** | Visual novel, terror psicológico, drama, mistério |
+| **Plataformas do jogo** | Windows, macOS, Linux e Android |
+| **Motor** | Ren'Py |
+| **Idioma original** | Inglês |
+| **Versão traduzida** | 1.01 |
+| **Classificação** | 18 anos |
+| **Onde baixar** | [Página oficial no itch.io](https://echoproject.itch.io/echo) |
+
+> [!WARNING]
+> **Conteúdo para maiores de 18 anos.** O jogo tem violência, tortura, uso de drogas e linguagem pesada. Se não estiver em um bom momento, deixe para depois.
+
+## Rotas
+
+A história começa com uma introdução comum e se divide em cinco rotas, uma para cada amigo de Chase. As histórias extras completam o jogo.
+
+<div align="center">
+
+<img width="32%" alt="Chase (Intro)" src="./assets/rotas/prologo.svg"> <img width="32%" alt="Carl" src="./assets/rotas/carl.svg"> <img width="32%" alt="Leo" src="./assets/rotas/leo.svg">
+
+<img width="32%" alt="TJ" src="./assets/rotas/tj.svg"> <img width="32%" alt="Flynn" src="./assets/rotas/flynn.svg"> <img width="32%" alt="Jenna" src="./assets/rotas/jenna.svg">
+
+</div>
+
+## Personagens
+
+| Personagem | Espécie | Quem é |
+| :-- | :-- | :-- |
+| **Chase** | Lontra | O protagonista. Estuda jornalismo e volta a Echo para um trabalho da faculdade |
+| **Carl** | Carneiro | Amigo de infância que continua em Echo, na casa grande da família |
+| **Leo** | Lobo | Um dos primeiros amigos de Chase, com quem tem um passado mal resolvido |
+| **TJ** | Lince | O mais gentil do grupo, que os outros costumam proteger |
+| **Flynn** | Monstro-de-gila | Direto e sem paciência para fingir que está tudo bem |
+| **Jenna** | Feneco | A cabeça fria da turma e uma das primeiras amigas de Chase |
+
+<img width="100%" alt="" src="./assets/teeth.svg">
+
+## Progresso da tradução
 
 <!-- PROJECTS -->
 
@@ -155,20 +209,81 @@ Tradução completa de Echo para português brasileiro. A Intro, a rota do TJ de
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
+## Instalação
+
+O patch ainda não tem download público. Quando sair, ele aparece em [Releases](https://github.com/mussolini-dev/nullfang-studio/releases), com o passo a passo aqui.
+
+Você vai precisar do jogo original, na **versão 1.01**. Baixe sempre pela [página oficial](https://echoproject.itch.io/echo).
+
+> [!TIP]
+> Para ser avisado, clique em **Watch** no topo da página, escolha **Custom** e marque **Releases**.
+
+## Dúvidas
+
+<details>
+<summary><b>A tradução é oficial?</b></summary>
+<br>
+
+Não. É um projeto de fã, sem ligação com o Echo Project.
+
+</details>
+
+<details>
+<summary><b>O jogo inteiro está traduzido?</b></summary>
+<br>
+
+O texto de todas as rotas e das histórias extras está traduzido. Falta uma pequena parte das imagens, como mostra o [progresso](#progresso-da-tradução).
+
+</details>
+
+<details>
+<summary><b>Quando sai o patch?</b></summary>
+<br>
+
+Ainda não há data.
+
+</details>
+
+<details>
+<summary><b>Preciso do jogo original?</b></summary>
+<br>
+
+Sim, na versão 1.01. Baixe pela [página oficial](https://echoproject.itch.io/echo).
+
+</details>
+
+<details>
+<summary><b>Quem traduziu cada parte?</b></summary>
+<br>
+
+As tabelas de cada rota têm uma coluna **Texto** com o nome do grupo. Parte do trabalho é da [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR), usado sob a licença deles.
+
+</details>
+
+<details>
+<summary><b>Como apoio quem criou o jogo?</b></summary>
+<br>
+
+Pelo [Patreon do Echo Project](https://www.patreon.com/EchoGame).
+
+</details>
+
+<img width="100%" alt="" src="./assets/teeth.svg">
+
 ## Membros
 
 | Membro | Função |
 | :-- | :-- |
 | [Mussolini](https://github.com/mussolini-dev) | Fundador. Direção e localização |
 
-## Achou um erro?
+## Como ajudar
 
-Erro de digitação, frase estranha ou link quebrado: [abra uma issue](https://github.com/mussolini-dev/nullfang-studio/issues/new) e diga onde está. Um print ajuda.
+- **Achou um erro?** [Abra uma issue](https://github.com/mussolini-dev/nullfang-studio/issues/new) com a rota, a frase e um print, se tiver.
+- **Quer revisar?** Abra uma issue contando sua experiência e quais rotas você já jogou.
+- **Quer que mais gente encontre?** Deixe uma estrela no repositório.
 
----
+## Direitos
 
-<div align="center">
+**Echo**, seus personagens, sua história e sua arte pertencem ao [Echo Project](https://echoproject.itch.io). Esta é uma tradução de fã, sem fins lucrativos.
 
-Todas as obras pertencem aos seus respectivos criadores.
-
-</div>
+As partes da Kurage Studio seguem a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). As paisagens da seção [Rotas](#rotas) são ilustrações originais da Nullfang.
