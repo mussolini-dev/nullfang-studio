@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Nullfang Studio: um lobo segurando o nome do estúdio entre os dentes" src="./assets/banner.svg"></a>
+<a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Echo PT-BR da Nullfang: o elenco de Echo posando junto" src="./assets/96674bb2-c2aa-4767-ab79-a6c46408a4a4.png"></a>
 
 <h1>Traduzimos visual novels furry.<br>Histórias com dentes.</h1>
 
