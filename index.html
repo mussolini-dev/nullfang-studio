@@ -163,7 +163,7 @@ addEventListener('hashchange', show);
 show();
 }
 // O número do Echo vem de projects.json, igual ao GitHub
-fetch('projects.json').then(r => r.json()).then(({ projects }) => {
+fetch('https://raw.githubusercontent.com/mussolini-dev/Echo-PT-BR/main/projects.json').then(r => r.json()).then(({ projects }) => {
   const parts = projects.find(p => p.id === 'echo').routes.flatMap(r => r.parts || [r]);
   const add = k => parts.reduce((n, p) => n + p[k], 0);
   const pct = Math.floor(add('translated') * 100 / add('lines'));
