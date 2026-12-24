@@ -15,14 +15,14 @@ ROOT = Path(__file__).resolve().parent.parent
 GLYPHS = json.loads((ROOT / "scripts" / "anton.json").read_text(encoding="utf-8"))
 VOID, BITE, BONE, ASH, MUTED = "#0B090C", "#FF3B1F", "#F1EDE6", "#2A2530", "#A79FAE"
 W, PAD = 900, 40
+MARK = "M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z"
 
 TEXT = {
     "README.md": {
         "lang": "en",
         "empty": "No translations announced yet. The first one will show up here.",
         "translated": "Translated", "reviewed": "Reviewed",
-        "lines": "lines in total", "left": "lines to go", "ready": "routes translated",
-        "row": "{done} of {total} lines", "row_left": "{left} to go", "row_done": "all translated",
+        "lines": "lines in total", "unit": "lines", "by": "by", "ready": "routes translated",
         "status": ["Not started", "Translating", "Waiting for review", "In review", "Finished", "Translated"],
         "details": "Every route, part by part", "part": "Part", "to_go": "To go", "whole": "Whole route",
         "art": "Images", "art_head": "Type", "source": "Text by", "and": " and ", "credits": "Credits",
@@ -34,8 +34,7 @@ TEXT = {
         "lang": "pt",
         "empty": "Nenhuma tradução anunciada ainda. A primeira vai aparecer aqui.",
         "translated": "Traduzido", "reviewed": "Revisado",
-        "lines": "linhas no total", "left": "linhas faltando", "ready": "rotas traduzidas",
-        "row": "{done} de {total} linhas", "row_left": "faltam {left}", "row_done": "tudo traduzido",
+        "lines": "linhas no total", "unit": "linhas", "by": "por", "ready": "rotas traduzidas",
         "status": ["Não começou", "Traduzindo", "Esperando revisão", "Em revisão", "Pronta", "Traduzida"],
         "details": "Todas as rotas, parte por parte", "part": "Parte", "to_go": "Faltam", "whole": "Rota inteira",
         "art": "Imagens", "art_head": "Tipo", "source": "Texto", "and": " e ", "credits": "Créditos",
@@ -123,16 +122,11 @@ def label(x, y, string, size=22, color=MUTED, end=False):
             f'font-weight="700" font-size="{size}"{anchor}>{escape(string)}</text>')
 
 
-def fangs(x, y, w, h, done, total, color, uid, n=30):
-    """A row of fangs, bitten exactly as far as the work has gone."""
-    step = w / n
-    shape = "".join(f"M{x + i * step:.1f} {y}h{step - 3:.1f}l{-(step - 3) / 2:.1f} {h}z" for i in range(n))
+def line(x, y, w, done, total, color, h=6):
+    """A thin progress line."""
     lit = w * done / total if total else 0
-    out = f'<path fill="{ASH}" d="{shape}"/>'
-    if done:
-        out += (f'<clipPath id="{uid}"><path d="M{x} {y}h{max(lit, step / 2):.1f}v{h}H{x}z"/></clipPath>'
-                f'<path fill="{color}" clip-path="url(#{uid})" d="{shape}"/>')
-    return out
+    return (f'<path fill="{ASH}" d="M{x} {y}h{w}v{h}h-{w}z"/>'
+            + (f'<path fill="{color}" d="M{x} {y}h{lit:.1f}v{h}h-{lit:.1f}z"/>' if done else ""))
 
 
 def svg(height, alt, body):
@@ -141,56 +135,46 @@ def svg(height, alt, body):
 
 
 def overview(project, totals, ready, text, alt):
-    lines, translated, reviewed = totals
-    lang = text["lang"]
-    body = f'<path fill="{BITE}" d="M0 0h{W}v176H0z"/>'
-    # The bottom edge of the orange block is a jaw
-    body += f'<path fill="{BITE}" d="M0 175' + "".join(f"l22.5 {26 if i % 5 else 48}l22.5 {-26 if i % 5 else -48}" for i in range(20)) + 'z"/>'
-    size = min(118, 118 * 520 / max(width(project["title"].upper(), 118), 1))
-    body += title(PAD, 146, project["title"].upper(), size, VOID)
-    body += title(W - PAD, 146, f"{percent(translated, lines)}%", 118, VOID, end=True)
-    bars = [(text["translated"], translated, lines, BITE)]
-    if reviewed is not None:
-        bars.append((text["reviewed"], reviewed, lines, BONE))
-    elif project.get("art"):
-        total, done, _ = count({"parts": project["art"]})
-        bars.append((f'{text["art"]}: {done}/{total}', done, total, BONE))
-    for i, (name, done, total, color) in enumerate(bars):
-        y = 284 + i * 98
-        body += label(PAD, y, name, 26, BONE) + title(W - PAD, y + 2, f"{percent(done, total)}%", 34, color, end=True)
-        body += fangs(PAD, y + 16, W - 2 * PAD, 36, done, total, color, f"o{i}")
-    stats = ((number(lines, lang), text["lines"]), (number(lines - translated, lang), text["left"]),
-             (f'{ready}/{len(project["routes"])}', text["ready"]))
-    for x, (value, name) in zip((PAD, 330, 620), stats):
-        body += title(x, 530, value, 58, BONE) + label(x, 566, name, 24)
-    return svg(600, alt, body)
+    lines, translated, _ = totals
+    lang, height, left = text["lang"], 264, 262
+    # Studio mark on an orange block with a bitten edge
+    body = (f'<path fill="{BITE}" d="M0 0h196' + "".join(f"l{24 if i != 1 else 40} 33l-{24 if i != 1 else 40} 33" for i in range(4))
+            + f'H0z"/><path fill="{VOID}" transform="translate(48 82) scale(.5)" d="{MARK}"/>')
+    name = project["title"].upper()
+    body += title(left, 92, name, min(64, 64 * 330 / max(width(name, 64), 1)), BONE)
+    body += title(W - PAD, 92, f"{percent(translated, lines)}%", 64, BITE, end=True)
+    body += label(W - PAD - width(f"{percent(translated, lines)}%", 64) - 16, 90, text["translated"].lower(), 22, MUTED, end=True)
+    body += line(left, 122, W - PAD - left, translated, lines, BITE)
+    stats = [(number(lines, lang), text["lines"]), (f'{ready}/{len(project["routes"])}', text["ready"])]
+    if project.get("art"):
+        total, done, _ = count({"name": text["art"], "parts": project["art"]})
+        stats.append((f"{done}/{total}", text["art"].lower()))
+    for x, (value, what) in zip((left, 478, 720), stats):
+        body += title(x, 194, value, 40, BONE) + label(x, 226, what, 21)
+    return svg(height, alt, body)
 
 
 def route_card(project, text):
-    lang, row = text["lang"], 146
-    body, alts = "", []
-    for i, route in enumerate(project["routes"]):
-        lines, translated, reviewed = count(route)
-        t = percent(translated, lines)
-        y, state = i * row, status(lines, translated, reviewed)
-        name = local(route["name"], lang)
-        if i:
-            body += f'<path fill="{ASH}" d="M{PAD} {y}h{W - 2 * PAD}v2H{PAD}z"/>'
-        body += title(PAD, y + 56, name.upper(), 40, BONE)
-        body += label(PAD + width(name.upper(), 40) + 18, y + 54, text["status"][state], 22, MUTED if not state else BITE)
-        body += title(W - PAD, y + 56, f"{t}%", 40, BITE if t else MUTED, end=True)
-        body += fangs(PAD, y + 72, W - 2 * PAD, 26, translated, lines, BITE, f"t{i}")
-        if reviewed is None:
-            right = f'{text["source"]}: {sources(route, text)}' if sources(route, text) else ""
-        else:
-            right = f'{text["reviewed"]}: {percent(reviewed, lines)}%'
-            body += (f'<path fill="{ASH}" d="M{PAD} {y + 102}h{W - 2 * PAD}v5H{PAD}z"/>'
-                     f'<path fill="{BONE}" d="M{PAD} {y + 102}h{(W - 2 * PAD) * reviewed / (lines or 1):.1f}v5H{PAD}z"/>')
-        left = text["row_left"].format(left=number(lines - translated, lang)) if translated < lines else text["row_done"]
-        body += label(PAD, y + 133, text["row"].format(done=number(translated, lang), total=number(lines, lang)) + " · " + left, 21)
-        body += label(W - PAD, y + 133, right, 21, BONE, end=True)
-        alts.append(describe(name, lines, translated, reviewed, text))
-    return svg(len(project["routes"]) * row + 12, ". ".join(alts), body), ". ".join(alts)
+    lang, row, col, gap = text["lang"], 122, 390, 40
+    tiles = [(r["name"], count(r), sources(r, text)) for r in project["routes"]]
+    alts = [describe(name, *c, text) for name, c, _ in tiles]
+    if project.get("art"):
+        tiles.append((text["art"], count({"name": text["art"], "parts": project["art"]}), None))
+    body = ""
+    for i, (name, (lines, translated, reviewed), author) in enumerate(tiles):
+        x, y = PAD + i % 2 * (col + gap), 22 + i // 2 * row
+        shown = local(name, lang).upper()
+        body += title(x, y + 46, shown, 34, BONE)
+        body += title(x + col, y + 46, f"{percent(translated, lines)}%", 34, BONE if translated else MUTED, end=True)
+        body += line(x, y + 60, col, translated, lines, BITE)
+        note = f'{text["by"]} {author}' if author else ""
+        if reviewed is not None:
+            body += line(x, y + 69, col, reviewed, lines, BONE, 3)
+            note = f'{text["reviewed"]}: {percent(reviewed, lines)}%'
+        total = number(lines, lang) if translated == lines else f"{number(translated, lang)}/{number(lines, lang)}"
+        body += label(x, y + 92, note, 19)
+        body += label(x + col, y + 92, total + (f' {text["unit"]}' if author is not None else ""), 19, end=True)
+    return svg(22 + (len(tiles) + 1) // 2 * row + 6, ". ".join(alts), body), ". ".join(alts)
 
 
 # ---------- README ----------
