@@ -205,9 +205,17 @@ Complete Brazilian Portuguese translation of Echo. The Intro, TJ's route from Mo
 
 ## Installation
 
-The patch has no public download yet. When it is out, it will be in [Releases](https://github.com/mussolini-dev/nullfang-studio/releases), with the steps here.
+### Android
 
-You will need the original game, **version 1.01**. Always get it from the [official page](https://echoproject.itch.io/echo).
+**[Download the APK (766 MB)](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk)**
+
+1. Uninstall any copy of Echo you already have on your phone. This may erase your progress.
+2. Download the file from the link above.
+3. Open the file and allow the installation.
+
+### PC
+
+There is no download yet. When it is out, you will need the original game, **version 1.01**, from the [official page](https://echoproject.itch.io/echo).
 
 > [!TIP]
 > To get notified, click **Watch** at the top of the page, choose **Custom** and tick **Releases**.
@@ -234,7 +242,7 @@ The text of every route and side story is translated. A small part of the images
 <summary><b>When is the patch out?</b></summary>
 <br>
 
-There is no date yet.
+The Android version is [out now](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk). There is no date for PC yet.
 
 </details>
 
@@ -242,7 +250,7 @@ There is no date yet.
 <summary><b>Do I need the original game?</b></summary>
 <br>
 
-Yes, version 1.01. Get it from the [official page](https://echoproject.itch.io/echo).
+On Android, no. On PC, yes, version 1.01, from the [official page](https://echoproject.itch.io/echo).
 
 </details>
 

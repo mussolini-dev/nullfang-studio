@@ -205,9 +205,17 @@ Tradução completa de Echo para português brasileiro. A Intro, a rota do TJ de
 
 ## Instalação
 
-O patch ainda não tem download público. Quando sair, ele aparece em [Releases](https://github.com/mussolini-dev/nullfang-studio/releases), com o passo a passo aqui.
+### Android
 
-Você vai precisar do jogo original, na **versão 1.01**. Baixe sempre pela [página oficial](https://echoproject.itch.io/echo).
+**[Baixar o APK (766 MB)](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk)**
+
+1. Desinstale o Echo que você já tiver no celular. Isso pode apagar o seu progresso.
+2. Baixe o arquivo pelo link acima.
+3. Abra o arquivo e permita a instalação.
+
+### PC
+
+Ainda não tem download. Quando sair, você vai precisar do jogo original, na **versão 1.01**, baixado na [página oficial](https://echoproject.itch.io/echo).
 
 > [!TIP]
 > Para ser avisado, clique em **Watch** no topo da página, escolha **Custom** e marque **Releases**.
@@ -234,7 +242,7 @@ O texto de todas as rotas e das histórias extras está traduzido. Falta uma peq
 <summary><b>Quando sai o patch?</b></summary>
 <br>
 
-Ainda não há data.
+A versão para Android [já saiu](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk). A de PC ainda não tem data.
 
 </details>
 
@@ -242,7 +250,7 @@ Ainda não há data.
 <summary><b>Preciso do jogo original?</b></summary>
 <br>
 
-Sim, na versão 1.01. Baixe pela [página oficial](https://echoproject.itch.io/echo).
+No Android, não. No PC, sim, na versão 1.01, baixado na [página oficial](https://echoproject.itch.io/echo).
 
 </details>
 
