@@ -219,20 +219,42 @@ const go = step => {
 $('prev').onclick = () => go(-1);
 $('next').onclick = () => go(1);
 
-// Os botões do patch usam projects.json: "download" (PC) e "download_android".
-// Enquanto o endereço estiver vazio, o botão mostra "em breve".
-const patch = p => {
-  const items = [['PC', p.download], ['Android', p.download_android]];
-  $('patch').replaceChildren(...items.map(([name, url]) => url
-    ? el('a', { className: 'btn', href: url, textContent: name })
-    : el('span', { className: 'btn off', textContent: name + ': em breve' })));
-  const any = items.some(x => x[1]);
-  $('patch-note').textContent = any
-    ? 'Você precisa do jogo original na versão 1.01.'
-    : 'O patch ainda não foi publicado. Quando sair, você vai precisar do jogo original na versão 1.01.';
-  $('state').textContent = any ? 'Disponível para download' : 'Texto traduzido, patch em breve';
+// Os botões acendem sozinhos quando existe um arquivo na página de Releases do GitHub:
+// Android: qualquer arquivo .apk ou com "android" no nome. PC: um arquivo com "pc" no nome.
+// Se preferir outro endereço, preencha "download_android" ou "download" em projects.json.
+const icons = {
+  Android: 'M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM5 17h14M11 19.5h2',
+  PC: 'M5 4h14a1 1 0 0 1 1 1v10H4V5a1 1 0 0 1 1-1ZM2 19h20l-2-4H4Z'
 };
-patch({});
+const icon = name => {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML = '<path d="' + icons[name] + '"/>';
+  return svg;
+};
+const files = { Android: null, PC: null };
+const patch = () => {
+  $('patch').replaceChildren(...Object.entries(files).map(([name, f]) => f
+    ? el('a', { className: 'btn', href: f.url }, icon(name), 'Baixar para ' + name + (f.size ? ' (' + f.size + ')' : ''))
+    : el('span', { className: 'btn off' }, icon(name), name + ': em breve')));
+  $('patch-note').textContent =
+    files.Android ? 'No Android, desinstale antes o Echo que você já tiver, porque os dois não funcionam juntos. Isso pode apagar o seu progresso. Depois abra o arquivo baixado e permita a instalação.'
+    : files.PC ? 'No PC, você precisa do jogo original na versão 1.01.'
+    : 'O patch ainda não foi publicado.';
+  $('state').textContent = files.Android || files.PC ? 'Disponível para download' : 'Texto traduzido, patch em breve';
+};
+patch();
+fetch('https://api.github.com/repos/mussolini-dev/nullfang-studio/releases?per_page=10').then(r => r.json()).then(list => {
+  const all = list.flatMap(r => r.assets);
+  const pick = (name, test) => {
+    const a = all.find(x => test.test(x.name));
+    if (a && !files[name]) files[name] = { url: a.browser_download_url, size: Math.max(1, Math.round(a.size / 1048576)) + ' MB' };
+  };
+  pick('Android', /\.apk$|android/i);
+  pick('PC', /(^|[^a-z])pc([^a-z]|$)/i);
+  patch();
+}).catch(() => {});
 
 const sum = (list, k) => list.reduce((n, p) => n + p[k], 0);
 const num = n => n.toLocaleString('pt-BR');
@@ -254,7 +276,9 @@ const card = (name, parts, unit) => {
 };
 fetch('../projects.json').then(r => r.json()).then(({ projects }) => {
   const p = projects.find(x => x.id === 'echo');
-  patch(p);
+  if (p.download_android) files.Android = { url: p.download_android };
+  if (p.download) files.PC = { url: p.download };
+  patch();
   $('routes').replaceChildren(...p.routes.map(r => card(r.name, r.parts || [r], 'linhas')),
     ...(p.art ? [card('Imagens', p.art, 'imagens')] : []));
   if (p.credit) $('credit').replaceChildren(...rich(p.credit.pt));
