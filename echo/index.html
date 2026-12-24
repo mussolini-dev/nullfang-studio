@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://mussolini-dev.github.io/nullfang-studio/echo/">
 <meta property="og:title" content="Echo PT-BR | Tradução para português brasileiro">
 <meta property="og:description" content="Tradução de fã da visual novel de terror Echo, por Nullfang.">
-<meta property="og:image" content="https://mussolini-dev.github.io/nullfang-studio/echo/img/menu.jpg">
+<meta property="og:image" content="https://mussolini-dev.github.io/nullfang-studio/echo/img/tela-inicial.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 300 300'%3E%3Crect x='-50' y='-50' width='300' height='300' fill='%23FF3B1F'/%3E%3Cpath d='M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z' fill='%230B090C'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700&display=swap">
 <style>
@@ -31,7 +31,7 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px}
 nav a{display:flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;border-bottom:3px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:var(--bite)}
 .hero{position:relative;border-top:3px solid var(--bite);overflow:hidden;background:#17100f}
-.hero::before{content:"";position:absolute;inset:-40px;background:url(img/menu.jpg) 50% 40%/cover;filter:blur(18px) brightness(.32)}
+.hero::before{content:"";position:absolute;inset:-40px;background:url(img/tela-inicial.jpg) 50% 40%/cover;filter:blur(18px) brightness(.32)}
 .hero .in{position:relative;display:flex;align-items:center;gap:clamp(20px,4vw,48px);padding-block:48px}
 .hero img{flex:none;width:clamp(120px,20vw,200px);border:2px solid var(--bone)}
 .hero h1{font-size:clamp(56px,11vw,120px);line-height:.95}
@@ -73,7 +73,15 @@ main section+section{margin-top:56px}
 .who{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 .who h3{margin-bottom:6px}
 .who ul{list-style:none;padding:0}
-#credit{margin-top:24px;max-width:68ch}
+.thanks{background:var(--bone);color:var(--void);padding:clamp(24px,4vw,40px);border-left:12px solid var(--bite)}
+.thanks p{max-width:62ch}
+.thanks dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:24px 32px;margin:28px 0;padding-top:24px;border-top:3px solid var(--void)}
+.thanks dt{color:#5B5360;margin-bottom:4px}
+.thanks dd{font:400 24px/1.3 Anton,Impact,sans-serif}
+.thanks .row{margin-top:24px}
+.thanks .btn:hover{background:var(--void);color:var(--bone)}
+.thanks .alt{color:var(--void);box-shadow:inset 0 0 0 2px var(--void)}
+.thanks a:focus-visible{outline-color:var(--void)}
 details{border-top:1px solid var(--ash)}
 details:last-child{border-bottom:1px solid var(--ash)}
 summary{cursor:pointer;padding:14px 0;font-weight:700}
@@ -105,13 +113,14 @@ footer .in{padding-block:32px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-c
 
 <div class="in">
 <div class="gal" role="group" aria-label="Imagens do jogo">
-<img src="img/menu.jpg" alt="Tela inicial de Echo em português">
-<img src="img/cena.jpg" alt="Cena de abertura com a placa de Echo e a fala: Você só está andando em círculos" hidden>
-<img src="img/corredor.jpg" alt="Corredor escuro com um lustre aceso" hidden>
-<img src="img/mina.jpg" alt="Entrada de uma mina com o título Domingo" hidden>
+<img src="img/tela-inicial.jpg" alt="Tela inicial de Echo em português, com o elenco em volta de uma caminhonete">
+<img src="img/placa.jpg" alt="Placa de Echo com a fala: Você só está andando em círculos" hidden>
+<img src="img/escolha.jpg" alt="Escolha do jogo: apoiar-se no Carl ou apoiar-se no TJ" hidden>
+<img src="img/leo.jpg" alt="Leo com a mão no ombro de Chase, dizendo: Ninguém gosta daqui, Chase" hidden>
+<img src="img/espelho.jpg" alt="Chase assustado com o próprio reflexo no espelho" hidden>
 <button id="prev" aria-label="Imagem anterior"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
 <button id="next" aria-label="Próxima imagem"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
-<p id="pos" aria-live="polite">1 de 4</p>
+<p id="pos" aria-live="polite">1 de 5</p>
 </div>
 
 <div class="cols">
@@ -148,10 +157,20 @@ footer .in{padding-block:32px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-c
 <h2>Créditos</h2>
 <div class="who">
 <div><h3>Nullfang</h3><ul><li>Mussolini: direção e localização</li></ul></div>
-<div><h3>Kurage Studio</h3><ul><li>Heruzinyo</li><li>Jenna</li><li>mementos</li></ul></div>
 <div><h3>Jogo original</h3><ul><li>Echo Project</li></ul></div>
 </div>
-<p id="credit"></p>
+</section>
+
+<section id="kurage" class="thanks">
+<h2>Obrigado, Kurage Studio</h2>
+<p>Heruzinyo e a equipe dele começaram a traduzir Echo para o português brasileiro antes da gente. Parte desta tradução foi construída em cima do trabalho deles.</p>
+<dl>
+<div><dt>Tradução</dt><dd>Heruzinyo</dd><dd>Jenna</dd><dd>liamsdk</dd><dd>RyanVordek</dd></div>
+<div><dt>Revisão</dt><dd>mementos</dd></div>
+<div><dt>Edição gráfica e modificação de arquivos</dt><dd>Heruzinyo</dd></div>
+</dl>
+<p id="credit">As partes da Kurage Studio são usadas sob a licença CC BY-NC-SA 4.0, com alterações.</p>
+<div class="row"><a class="btn" href="https://heruzinyo.github.io/KURAGE-STUDIO/">Site da Kurage</a><a class="btn alt" href="https://heruzinyo.github.io/KURAGE-STUDIO/projetos/echo/">Echo na Kurage</a><a class="btn alt" href="https://github.com/Heruzinyo/EchoPTBR">GitHub</a><a class="btn alt" href="https://discord.gg/uqAtBzsmCk">Discord</a></div>
 </section>
 
 <section id="notas">
