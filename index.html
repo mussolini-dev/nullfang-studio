@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nullfang Studio</title>
+<meta name="claude:search" content="Website of Nullfang Studio, a small group making and localizing dark furry visual novels. Visitors browse projects, news, guides and members. Black, red and bone colors with a giant wolf face holding the studio name in its jaws.">
+<meta name="description" content="Nullfang Studio. Visual novels and localization. Stories with teeth.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 300 300'%3E%3Crect x='-50' y='-50' width='300' height='300' fill='%23FF3B1F'/%3E%3Cpath d='M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z' fill='%230B090C'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700&family=Dela+Gothic+One&display=swap">
+<style>
+:root{color-scheme:dark;--void:#0B090C;--bite:#FF3B1F;--bone:#F1EDE6;--ash:#2A2530}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--void);color:var(--bone);font:500 17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(38px,6vw,52px)}
+h3{font-size:30px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--bone);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+.view{padding-block:64px}
+.view[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:12px;font:400 26px/1 Anton,Impact,sans-serif;text-decoration:none;min-height:44px}
+.logo svg{width:40px;height:40px;background:var(--bite)}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;border-bottom:3px solid transparent}
+@media(max-width:480px){nav{gap:0 13px}nav a{font-size:16px}}
+nav a:hover,nav a[aria-current]{border-color:var(--bite)}
+</style>
+<header><div class="in">
+<a class="logo" href="#home"><svg viewBox="-50 -50 300 300" aria-hidden="true"><path fill="#0B090C" d="M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z"/></svg>NULLFANG</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#news">News</a><a href="#guides">Guides</a><a href="#members">Members</a></nav>
+</div></header>
+
+<main>
+<style>
+.hero{background:var(--bite);overflow:hidden}
+.hero h1 svg{display:block;overflow:visible;width:100%;max-height:78vh}
+.pitch{background:var(--void)}
+.pitch .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-block:32px}
+.pitch p{font-size:21px;line-height:1.4;max-width:34em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--bite);color:var(--void);font-weight:700;text-decoration:none}
+.btn:hover{background:var(--bone)}
+</style>
+<section id="v-home">
+<div class="hero"><h1><svg role="img" aria-label="Nullfang" viewBox="0 0 1440 850">
+<path fill="#0B090C" d="M-2000 900V300H0L36 345 120 310 205 30 300 120 430 225 560 185 640 205 720 150 800 205 880 185 1010 225 1140 120 1235 30 1320 310 1404 345 1440 300H3440V900Z"/>
+<path fill="#FF3B1F" d="M212 110 275 170 360 240 225 300H180ZM1228 110 1165 170 1080 240 1215 300H1260Z"/>
+<path fill="#F1EDE6" d="M400 275 600 345 575 372 480 362ZM1040 275 840 345 865 372 960 362Z"/>
+<path fill="#0B090C" d="M508 305 528 312 520 372 510 370ZM932 305 912 312 920 372 930 370Z"/>
+<path fill="#FF3B1F" d="M40 400 100 425 150 640 215 440 290 500 350 445 430 510 500 450 585 515 655 452 720 500 785 452 855 515 940 450 1010 510 1090 445 1150 500 1225 440 1290 640 1340 425 1400 400 1375 640 1330 800 1285 815 1232 690 1175 825 1090 765 1020 835 930 768 850 838 720 770 590 838 510 768 420 835 350 765 265 825 208 690 155 815 110 800 65 640Z"/>
+<text x="240" y="734" textLength="960" lengthAdjust="spacingAndGlyphs" fill="#0B090C" font-family="Anton,Impact,sans-serif" font-size="226" font-weight="400">NULLFANG</text>
+<text x="720" y="94" text-anchor="middle" fill="#0B090C" font-family="'Dela Gothic One',sans-serif" font-size="64" font-weight="400">虚牙</text>
+</svg></h1></div>
+<div class="pitch"><div class="in"><p>We make and localize dark furry visual novels: horror, mystery and tense romance. Stories with teeth.</p><a class="btn" href="#projects">See projects</a></div></div>
+</section>
+
+<style>
+.news{background:var(--bone);color:var(--void)}
+.news article p{margin-top:8px}
+.news article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 32px;padding-block:28px;border-top:3px solid var(--void);margin-top:28px}
+@media(max-width:640px){.news article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view news" id="v-news"><div class="in">
+<h2>News</h2>
+<!-- NEWS: copy one <article> to add a post -->
+<article><time datetime="2026-12-24">December 24, 2026</time><div><h3>Nullfang is open</h3><p>The studio has a name, a face and a first story in the works: Last Howl.</p></div></article>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:32px}
+.proj svg{display:block;width:100%;background:#0B090C}
+.proj p{margin-top:16px;max-width:60ch}
+.tag{display:inline-block;background:var(--void);color:var(--bone);font-weight:700;font-size:15px;padding:4px 12px;margin-bottom:16px}
+#v-projects{background:var(--bite);color:var(--void)}
+#v-projects h3{font-size:clamp(44px,8vw,84px)}
+@media(max-width:720px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view" id="v-projects"><div class="in">
+<h2>Projects</h2>
+<!-- PROJECTS: copy one <article> to add a project -->
+<article class="proj">
+<svg viewBox="0 0 440 560" role="img" aria-label="Last Howl cover: a wolf in front of a red moon"><circle cx="220" cy="225" r="150" fill="#FF3B1F"/><path fill="#0B090C" d="M0 560V470L95 400 150 330 165 250 205 185 250 95 262 150 292 140 285 185 312 235 300 290 330 370 440 440V560Z"/><path fill="#F1EDE6" d="M236 176 262 184 246 192Z"/><path fill="#2A2530" d="M0 560V500L110 455 200 480 300 440 440 490V560Z"/><text x="32" y="528" fill="#F1EDE6" font-family="Anton,Impact,sans-serif" font-size="76">LAST HOWL</text></svg>
+<div><span class="tag">In concept</span><h3>Last Howl</h3><p>In a mountain town, someone from the pack vanishes every full moon. Only one wolf remembers they ever existed.</p><p>The closer he gets to the truth, the more his own name disappears from the dialogue.</p></div>
+</article>
+</div></section>
+
+<section class="view" id="v-guides" style="background:var(--ash)"><div class="in">
+<h2>Guides</h2>
+<p style="margin-top:20px;font-size:21px;max-width:34em">No guides yet. Our notes on writing and localizing visual novels will live here.</p>
+</div></section>
+
+<style>
+.who{display:flex;flex-wrap:wrap;gap:32px;margin-top:32px}
+.who article{display:flex;align-items:center;gap:20px}
+.who svg{flex:none;width:96px;height:96px;border-radius:50%;background:var(--bite)}
+</style>
+<section class="view" id="v-members"><div class="in">
+<h2>Members</h2>
+<!-- MEMBERS: change the name below; copy one <article> to add a person -->
+<div class="who">
+<article><svg viewBox="-100 -100 400 400" aria-hidden="true"><path fill="#0B090C" d="M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z"/></svg><div><h3>Founder</h3><p>Direction and localization</p></div></article>
+</div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--void);border-top:3px solid var(--bite)}
+footer .in{padding-block:32px;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+#links{display:flex;flex-wrap:wrap;gap:0 22px}
+#links>*{display:flex;align-items:center;min-height:44px;font-weight:700}
+#links span{color:#A79FAE;font-weight:500}
+</style>
+<footer><div class="in"><p>All works belong to their respective creators.</p><div id="links"></div></div></footer>
+
+<script>
+{
+// LINKS: paste your addresses between the quotes. Empty ones show as "soon".
+const links = {
+  "Discord": "",
+  "itch.io": "",
+  "GitHub": "",
+  "Bluesky": "",
+  "YouTube": "",
+  "VNDB": ""
+};
+const box = document.getElementById('links');
+for (const [name, url] of Object.entries(links)) {
+  const el = document.createElement(url ? 'a' : 'span');
+  if (url) el.href = url;
+  el.textContent = url ? name : name + ' soon';
+  box.append(el);
+}
+
+const views = ['home', 'projects', 'news', 'guides', 'members'];
+const show = () => {
+  const h = location.hash.slice(1), cur = views.includes(h) ? h : 'home';
+  for (const v of views) {
+    // The home page also shows the latest news and the projects
+    document.getElementById('v-' + v).hidden = !(v === cur || (cur === 'home' && (v === 'news' || v === 'projects')));
+  }
+  for (const a of document.querySelectorAll('nav a')) {
+    if (a.hash === '#' + cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  }
+  scrollTo(0, 0);
+};
+addEventListener('hashchange', show);
+show();
+}
+</script>
+</body>
+</html>
