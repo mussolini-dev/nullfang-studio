@@ -197,7 +197,7 @@ A história começa com uma introdução comum e se divide em cinco rotas, uma p
 
 #### Créditos
 
-Tradução completa de Echo para português brasileiro. A Intro, a rota do TJ de segunda a sexta, o início da rota do Carl (segunda) e as imagens usam o trabalho da [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR) (Heruzinyo, Jenna e mementos), sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br), com alterações. As demais rotas foram traduzidas pela Nullfang.
+Tradução completa de Echo para português brasileiro. A Intro, a rota do TJ de segunda a sexta, o início da rota do Carl (segunda) e as imagens usam o trabalho da [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR) (Heruzinyo, Jenna, liamsdk, RyanVordek e mementos), sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br), com alterações. As demais rotas foram traduzidas pela Nullfang.
 
 <!-- /PROJECTS -->
 

@@ -197,7 +197,7 @@ The story opens with a shared introduction and splits into five routes, one for 
 
 #### Credits
 
-Complete Brazilian Portuguese translation of Echo. The Intro, TJ's route from Monday to Friday, the start of Carl's route (Monday) and the images use the work of [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR) (Heruzinyo, Jenna and mementos), under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license, with changes. Nullfang translated all the other routes.
+Complete Brazilian Portuguese translation of Echo. The Intro, TJ's route from Monday to Friday, the start of Carl's route (Monday) and the images use the work of [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR) (Heruzinyo, Jenna, liamsdk, RyanVordek and mementos), under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license, with changes. Nullfang translated all the other routes.
 
 <!-- /PROJECTS -->
 
