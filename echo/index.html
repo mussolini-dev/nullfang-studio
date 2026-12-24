@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Echo PT-BR | Tradução de Echo para português brasileiro | Nullfang</title>
+<meta name="description" content="Tradução de fã da visual novel Echo, do Echo Project, para português brasileiro. Download, progresso por rota, créditos e notas de atualização.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://mussolini-dev.github.io/nullfang-studio/echo/">
+<meta property="og:title" content="Echo PT-BR | Tradução para português brasileiro">
+<meta property="og:description" content="Tradução de fã da visual novel de terror Echo, por Nullfang.">
+<meta property="og:image" content="https://mussolini-dev.github.io/nullfang-studio/echo/img/menu.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 300 300'%3E%3Crect x='-50' y='-50' width='300' height='300' fill='%23FF3B1F'/%3E%3Cpath d='M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z' fill='%230B090C'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--void:#0B090C;--bite:#FF3B1F;--bone:#F1EDE6;--ash:#2A2530;--panel:#141117;--muted:#A79FAE}
+*{box-sizing:border-box;min-width:0}
+[id]{scroll-margin-top:24px}
+body{margin:0;background:var(--void);color:var(--bone);font:500 17px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.1}
+h2{font-size:34px;margin-bottom:20px}
+h3{font-size:22px}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--bone);outline-offset:3px}
+img{display:block;max-width:100%}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:12px;font:400 26px/1 Anton,Impact,sans-serif;text-decoration:none;min-height:44px}
+.logo svg{width:40px;height:40px;background:var(--bite)}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--bite)}
+.hero{position:relative;border-top:3px solid var(--bite);overflow:hidden;background:#17100f}
+.hero::before{content:"";position:absolute;inset:-40px;background:url(img/menu.jpg) 50% 40%/cover;filter:blur(18px) brightness(.32)}
+.hero .in{position:relative;display:flex;align-items:center;gap:clamp(20px,4vw,48px);padding-block:48px}
+.hero img{flex:none;width:clamp(120px,20vw,200px);border:2px solid var(--bone)}
+.hero h1{font-size:clamp(56px,11vw,120px);line-height:.95}
+.hero h1 span{display:block;font-size:clamp(20px,3.2vw,34px);line-height:1.2;margin-top:12px}
+.hero p{margin-top:12px;max-width:44em}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;background:var(--bite);color:var(--void);font:700 17px Archivo,Arial,sans-serif;text-decoration:none}
+.btn:hover{background:var(--bone)}
+.btn.alt{background:none;color:var(--bone);box-shadow:inset 0 0 0 2px var(--bone)}
+.btn.alt:hover{background:var(--bone);color:var(--void)}
+.btn.off{background:var(--ash);color:var(--muted)}
+.btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gal{position:relative;background:#000;margin-top:40px;border:1px solid var(--ash)}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:contain}
+.gal img[hidden]{display:none}
+.gal button{position:absolute;top:50%;translate:0 -50%;width:48px;height:48px;border:0;background:var(--bite);color:var(--void);cursor:pointer;display:grid;place-items:center}
+.gal button:hover{background:var(--bone)}
+.gal button svg{width:24px;fill:none;stroke:currentColor;stroke-width:3}
+#prev{left:16px}#next{right:16px}
+.gal p{position:absolute;right:16px;bottom:12px;background:var(--void);padding:2px 10px;font-weight:700;font-size:15px}
+@media(max-width:600px){.gal button{top:auto;bottom:0;translate:none}#prev{left:0}#next{left:48px;right:auto}.gal img{aspect-ratio:4/3;margin-bottom:48px}}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;padding-block:48px 72px}
+main section+section{margin-top:56px}
+.warn{display:grid;grid-template-columns:72px 1fr;background:var(--panel)}
+.warn+.warn{margin-top:12px}
+.warn>svg{width:100%;height:100%;padding:18px;background:var(--bite);fill:none;stroke:var(--void);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.warn.age>b{display:grid;place-items:center;background:var(--bone);color:var(--void);font:400 28px Anton,Impact,sans-serif}
+.warn div{padding:16px 20px}
+.dl h3{margin:24px 0 10px}
+.dl h3:first-of-type{margin-top:0}
+.note{color:var(--muted);margin-top:14px}
+#sobre p+p{margin-top:14px}
+#sobre p{max-width:68ch}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 40px}
+.top{display:flex;justify-content:space-between;gap:12px;font:400 26px/1.2 Anton,Impact,sans-serif}
+.bar{height:6px;background:var(--ash);margin:6px 0 8px}
+.bar i{display:block;height:100%;background:var(--bite)}
+.sub{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;color:var(--muted);font-size:15px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.who h3{margin-bottom:6px}
+.who ul{list-style:none;padding:0}
+#credit{margin-top:24px;max-width:68ch}
+details{border-top:1px solid var(--ash)}
+details:last-child{border-bottom:1px solid var(--ash)}
+summary{cursor:pointer;padding:14px 0;font-weight:700}
+details ul{padding:0 0 18px 20px}
+aside>div+div{margin-top:36px}
+aside h2{font-size:26px;margin-bottom:14px;padding-top:14px;border-top:3px solid var(--bite)}
+dt{color:var(--muted);font-size:15px}
+dd+dt{margin-top:10px}
+aside .links a{display:flex;align-items:center;min-height:44px;font-weight:700}
+@media(max-width:480px){nav{gap:0 13px}nav a{font-size:16px}}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.hero .in{align-items:flex-start;padding-block:32px}.hero .row .btn{width:100%}.warn{grid-template-columns:56px 1fr}.warn>svg{padding:12px}}
+footer{border-top:3px solid var(--bite)}
+footer .in{padding-block:32px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="logo" href="../#home"><svg viewBox="-50 -50 300 300" aria-hidden="true"><path fill="#0B090C" d="M0 0H60L130 120 150-50 200 200H140L70 80 50 250Z"/></svg>NULLFANG</a>
+<nav aria-label="Principal"><a href="../#home">Início</a><a href="../#projects" aria-current="page">Projetos</a><a href="../#news">Notícias</a><a href="../#guides">Guias</a><a href="../#members">Membros</a></nav>
+</div></header>
+
+<div class="hero"><div class="in">
+<img src="img/capa.jpg" width="183" height="277" alt="Capa de Echo">
+<div><h1>ECHO<span>Tradução para português brasileiro</span></h1>
+<p>Visual novel de terror do Echo Project, traduzida por fãs.</p>
+<div class="row" style="margin-top:22px"><a class="btn" href="#download">Download</a><a class="btn alt" href="#progresso">Ver progresso</a></div></div>
+</div></div>
+
+<div class="in">
+<div class="gal" role="group" aria-label="Imagens do jogo">
+<img src="img/menu.jpg" alt="Tela inicial de Echo em português">
+<img src="img/cena.jpg" alt="Cena de abertura com a placa de Echo e a fala: Você só está andando em círculos" hidden>
+<img src="img/corredor.jpg" alt="Corredor escuro com um lustre aceso" hidden>
+<img src="img/mina.jpg" alt="Entrada de uma mina com o título Domingo" hidden>
+<button id="prev" aria-label="Imagem anterior"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+<button id="next" aria-label="Próxima imagem"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+<p id="pos" aria-live="polite">1 de 4</p>
+</div>
+
+<div class="cols">
+<main>
+<section aria-label="Avisos">
+<div class="warn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20ZM12 10v4M12 17v.01"/></svg><div><h3>Aviso</h3><p>Echo é uma história pesada e não é para todo mundo. Se você não estiver em um bom momento, deixe para depois.</p></div></div>
+<div class="warn age"><b>18+</b><div><h3>Conteúdo adulto</h3><p>O jogo tem violência, tortura, uso de drogas e linguagem pesada.</p></div></div>
+</section>
+
+<section id="download" class="dl">
+<h2>Download</h2>
+<h3>Jogo original</h3>
+<div class="row"><a class="btn" href="https://echoproject.itch.io/echo">itch.io</a><a class="btn" href="https://www.patreon.com/EchoGame">Patreon</a></div>
+<h3>Patch em português</h3>
+<div class="row" id="patch"></div>
+<p class="note" id="patch-note"></p>
+<h3>Repositório</h3>
+<div class="row"><a class="btn alt" href="https://github.com/mussolini-dev/nullfang-studio">GitHub</a></div>
+</section>
+
+<section id="sobre">
+<h2>Sobre o jogo</h2>
+<p>Echo é uma cidade pequena e isolada no deserto do sudoeste dos Estados Unidos. Chase, uma lontra que cresceu lá, volta nas férias de primavera para fazer um trabalho da faculdade e rever os amigos de infância.</p>
+<p>O reencontro mexe com lembranças que o grupo preferia deixar quietas. Enquanto as velhas mágoas voltam, a cidade começa a mudar em volta deles, e fica cada vez mais difícil separar o medo do que é real.</p>
+<p>Depois da introdução, a história se divide em cinco rotas: Carl, Leo, TJ, Flynn e Jenna.</p>
+</section>
+
+<section id="progresso">
+<h2>Progresso</h2>
+<div class="routes" id="routes"><p>O progresso está no <a href="https://github.com/mussolini-dev/nullfang-studio/blob/main/README.pt-BR.md">GitHub</a>.</p></div>
+</section>
+
+<section id="creditos">
+<h2>Créditos</h2>
+<div class="who">
+<div><h3>Nullfang</h3><ul><li>Mussolini: direção e localização</li></ul></div>
+<div><h3>Kurage Studio</h3><ul><li>Heruzinyo</li><li>Jenna</li><li>mementos</li></ul></div>
+<div><h3>Jogo original</h3><ul><li>Echo Project</li></ul></div>
+</div>
+<p id="credit"></p>
+</section>
+
+<section id="notas">
+<h2>Notas de atualização</h2>
+<!-- NOTAS: copie um <details> inteiro para adicionar uma versão -->
+<details open><summary>24 de dezembro de 2026</summary><ul><li>Texto de todas as rotas e das histórias extras traduzido.</li><li>109 de 113 imagens prontas.</li><li>Página do projeto no ar.</li></ul></details>
+</section>
+</main>
+
+<aside>
+<div><h2>Informações do jogo</h2><dl>
+<dt>Versão</dt><dd>1.01 (1 Year Anniversary Version)</dd>
+<dt>Plataformas</dt><dd>Windows, macOS, Linux e Android</dd>
+<dt>Desenvolvedora</dt><dd>Echo Project</dd>
+<dt>Lançamento</dt><dd>15/08/2015 (primeira versão)<br>02/04/2021 (versão completa)</dd>
+<dt>Gênero</dt><dd>Visual novel, terror, drama, mistério</dd>
+<dt>Classificação</dt><dd>18 anos</dd></dl></div>
+<div><h2>Informações do patch</h2><dl>
+<dt>Nome</dt><dd>Echo PT-BR</dd>
+<dt>Grupo</dt><dd>Nullfang</dd>
+<dt>Traduzido do</dt><dd>Inglês (original)</dd>
+<dt>Funciona com</dt><dd>Echo 1.01</dd>
+<dt>Situação</dt><dd id="state">Texto traduzido</dd></dl></div>
+<div class="links"><h2>Páginas oficiais</h2><a href="https://echoproject.itch.io">Echo Project no itch.io</a><a href="https://www.patreon.com/EchoGame">Echo Project no Patreon</a></div>
+</aside>
+</div>
+</div>
+
+<footer><div class="in"><p>Echo e sua arte pertencem ao Echo Project.</p><p>Tradução de fã, sem fins lucrativos.</p></div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+const pics = [...document.querySelectorAll('.gal img')];
+let at = 0;
+const go = step => {
+  pics[at].hidden = true;
+  at = (at + step + pics.length) % pics.length;
+  pics[at].hidden = false;
+  $('pos').textContent = `${at + 1} de ${pics.length}`;
+};
+$('prev').onclick = () => go(-1);
+$('next').onclick = () => go(1);
+
+// Os botões do patch usam projects.json: "download" (PC) e "download_android".
+// Enquanto o endereço estiver vazio, o botão mostra "em breve".
+const patch = p => {
+  const items = [['PC', p.download], ['Android', p.download_android]];
+  $('patch').replaceChildren(...items.map(([name, url]) => url
+    ? el('a', { className: 'btn', href: url, textContent: name })
+    : el('span', { className: 'btn off', textContent: name + ': em breve' })));
+  const any = items.some(x => x[1]);
+  $('patch-note').textContent = any
+    ? 'Você precisa do jogo original na versão 1.01.'
+    : 'O patch ainda não foi publicado. Quando sair, você vai precisar do jogo original na versão 1.01.';
+  $('state').textContent = any ? 'Disponível para download' : 'Texto traduzido, patch em breve';
+};
+patch({});
+
+const sum = (list, k) => list.reduce((n, p) => n + p[k], 0);
+const num = n => n.toLocaleString('pt-BR');
+const names = { 'Side Stories': 'Histórias extras' };
+const rich = text => text.split(/(\[[^\]]+\]\([^)]+\))/).map(x => {
+  const m = x.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+  return m ? el('a', { href: m[2], textContent: m[1] }) : x;
+});
+const card = (name, parts, unit) => {
+  const all = sum(parts, 'lines'), done = sum(parts, 'translated'), pct = all ? Math.floor(done * 100 / all) : 0;
+  const by = [...new Set(parts.map(p => p.source).filter(Boolean))].join(' e ');
+  const fill = el('i');
+  fill.style.width = pct + '%';
+  return el('div', {},
+    el('div', { className: 'top' }, el('span', { textContent: names[name] || name }), el('span', { textContent: pct + '%' })),
+    el('div', { className: 'bar' }, fill),
+    el('div', { className: 'sub' }, el('span', { textContent: by ? 'por ' + by : '' }),
+      el('span', { textContent: (done === all ? num(all) : `${num(done)} de ${num(all)}`) + ' ' + unit })));
+};
+fetch('../projects.json').then(r => r.json()).then(({ projects }) => {
+  const p = projects.find(x => x.id === 'echo');
+  patch(p);
+  $('routes').replaceChildren(...p.routes.map(r => card(r.name, r.parts || [r], 'linhas')),
+    ...(p.art ? [card('Imagens', p.art, 'imagens')] : []));
+  if (p.credit) $('credit').replaceChildren(...rich(p.credit.pt));
+}).catch(() => {});
+}
+</script>
+</body>
+</html>
