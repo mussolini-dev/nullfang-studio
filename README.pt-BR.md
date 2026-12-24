@@ -34,34 +34,6 @@ Nenhuma tradução anunciada ainda. A primeira vai aparecer aqui.
 
 Erro de digitação, frase estranha ou link quebrado: [abra uma issue](https://github.com/mussolini-dev/nullfang-studio/issues/new) e diga onde está. Um print ajuda.
 
-<details>
-<summary>Como este repositório funciona</summary>
-
-<br>
-
-| Arquivo | O que faz |
-| :-- | :-- |
-| `index.html` | O site do estúdio |
-| `projects.json` | Todos os projetos e a contagem de linhas |
-| `scripts/progress.py` | Desenha os cartões de progresso e atualiza esta página |
-| `assets/` | Banner, botões e cartões de progresso |
-
-Para adicionar um projeto, coloque um bloco como este dentro dos colchetes em `projects.json`. As porcentagens são calculadas e esta página é atualizada automaticamente.
-
-```json
-{
-  "id": "nome-curto",
-  "title": "Título do jogo",
-  "game": "https://link-do-jogo-original",
-  "download": "",
-  "routes": [
-    { "name": "Prólogo", "lines": 1000, "translated": 250, "reviewed": 0 }
-  ]
-}
-```
-
-</details>
-
 ---
 
 <div align="center">
