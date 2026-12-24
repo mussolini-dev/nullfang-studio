@@ -47,13 +47,7 @@ O reencontro mexe com lembranças que o grupo preferia deixar quietas. Enquanto 
 
 A história começa com uma introdução comum e se divide em cinco rotas, uma para cada amigo de Chase. As histórias extras completam o jogo.
 
-<div align="center">
-
-<img width="32%" alt="Chase (Intro)" src="./assets/rotas/prologo.svg"> <img width="32%" alt="Carl" src="./assets/rotas/carl.svg"> <img width="32%" alt="Leo" src="./assets/rotas/leo.svg">
-
-<img width="32%" alt="TJ" src="./assets/rotas/tj.svg"> <img width="32%" alt="Flynn" src="./assets/rotas/flynn.svg"> <img width="32%" alt="Jenna" src="./assets/rotas/jenna.svg">
-
-</div>
+<img width="100%" alt="Prólogo e rotas do Carl, Leo, TJ, Flynn e Jenna" src="./assets/rotas.png">
 
 ## Personagens
 
@@ -286,4 +280,4 @@ Pelo [Patreon do Echo Project](https://www.patreon.com/EchoGame).
 
 **Echo**, seus personagens, sua história e sua arte pertencem ao [Echo Project](https://echoproject.itch.io). Esta é uma tradução de fã, sem fins lucrativos.
 
-As partes da Kurage Studio seguem a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). As paisagens da seção [Rotas](#rotas) são ilustrações originais da Nullfang.
+As partes da Kurage Studio seguem a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). As imagens da seção [Rotas](#rotas) são do jogo e pertencem ao Echo Project.

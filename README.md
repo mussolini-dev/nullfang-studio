@@ -47,13 +47,7 @@ It is a psychological horror story about friendship, guilt and memory. It takes 
 
 The story opens with a shared introduction and splits into five routes, one for each of Chase's friends. Side stories round out the game.
 
-<div align="center">
-
-<img width="32%" alt="Chase (Intro)" src="./assets/rotas/prologo.svg"> <img width="32%" alt="Carl" src="./assets/rotas/carl.svg"> <img width="32%" alt="Leo" src="./assets/rotas/leo.svg">
-
-<img width="32%" alt="TJ" src="./assets/rotas/tj.svg"> <img width="32%" alt="Flynn" src="./assets/rotas/flynn.svg"> <img width="32%" alt="Jenna" src="./assets/rotas/jenna.svg">
-
-</div>
+<img width="100%" alt="Introduction, Carl, Leo, TJ, Flynn and Jenna routes" src="./assets/rotas.png">
 
 ## Characters
 
@@ -286,4 +280,4 @@ Through the [Echo Project Patreon](https://www.patreon.com/EchoGame).
 
 **Echo**, its characters, its story and its art belong to [Echo Project](https://echoproject.itch.io). This is a non-profit fan translation.
 
-The parts by Kurage Studio are under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license. The landscapes in [Routes](#routes) are original illustrations by Nullfang.
+The parts by Kurage Studio are under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license. The images in [Routes](#routes) are from the game, by Echo Project.
