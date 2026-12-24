@@ -1,17 +1,19 @@
 <div align="center">
 
-<a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Echo PT-BR by Nullfang: the Echo cast posing together" src="./assets/96674bb2-c2aa-4767-ab79-a6c46408a4a4.png"></a>
+<a href="https://mussolini-dev.github.io/nullfang-studio/"><img width="100%" alt="Echo PT-BR da Nullfang: o elenco de Echo posando junto" src="./assets/96674bb2-c2aa-4767-ab79-a6c46408a4a4.png"></a>
 
-<h1>Echo PT-BR<br>Echo in Brazilian Portuguese</h1>
+<h1>Echo PT-BR<br>Tradução de Echo para português brasileiro</h1>
 
-A fan translation of **[Echo](https://echoproject.itch.io/echo)**, the horror visual novel by **[Echo Project](https://echoproject.itch.io)**.<br>Made by **Nullfang**. Stories with teeth.
+Tradução de fã da visual novel de terror **[Echo](https://echoproject.itch.io/echo)**, do **[Echo Project](https://echoproject.itch.io)**.<br>Feita pela **Nullfang**. Histórias com dentes.
 
-<img alt="text: translated" src="https://img.shields.io/badge/text-translated-FF3B1F?style=for-the-badge&labelColor=0B090C"> <img alt="language: pt-BR" src="https://img.shields.io/badge/language-pt--BR-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="game: v1.01" src="https://img.shields.io/badge/game-v1.01-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="age: 18+" src="https://img.shields.io/badge/age-18%2B-A8606A?style=for-the-badge&labelColor=0B090C">
+**Echo em português já está disponível para Android: [baixar o APK](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk) ou [ver a página do projeto](https://mussolini-dev.github.io/nullfang-studio/echo/).**
+
+<img alt="texto: traduzido" src="https://img.shields.io/badge/texto-traduzido-FF3B1F?style=for-the-badge&labelColor=0B090C"> <img alt="idioma: pt-BR" src="https://img.shields.io/badge/idioma-pt--BR-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="jogo: v1.01" src="https://img.shields.io/badge/jogo-v1.01-4B3A63?style=for-the-badge&labelColor=0B090C"> <img alt="idade: 18+" src="https://img.shields.io/badge/idade-18%2B-A8606A?style=for-the-badge&labelColor=0B090C">
 
 
-<a href="https://mussolini-dev.github.io/nullfang-studio/"><img height="56" alt="Visit the site" src="./assets/site-en.svg"></a>
+<a href="https://mussolini-dev.github.io/nullfang-studio/"><img height="56" alt="Visitar o site" src="./assets/site-pt.svg"></a>
 &nbsp;
-<a href="./README.pt-BR.md"><img height="56" alt="Ler em português" src="./assets/lang-pt.svg"></a>
+<a href="./README.en.md"><img height="56" alt="Read in English" src="./assets/lang-en.svg"></a>
 
 </div>
 
@@ -19,161 +21,161 @@ A fan translation of **[Echo](https://echoproject.itch.io/echo)**, the horror vi
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
-**[About the game](#about-the-game)** · **[Routes](#routes)** · **[Characters](#characters)** · **[Progress](#translation-progress)** · **[Installation](#installation)** · **[Questions](#questions)** · **[Help out](#help-out)** · **[Rights](#rights)**
+**[Sobre o jogo](#sobre-o-jogo)** · **[Rotas](#rotas)** · **[Personagens](#personagens)** · **[Progresso](#progresso-da-tradução)** · **[Instalação](#instalação)** · **[Dúvidas](#dúvidas)** · **[Como ajudar](#como-ajudar)** · **[Direitos](#direitos)**
 
-## About the game
+## Sobre o jogo
 
-Echo is a small, isolated town in the desert of the American Southwest. Chase, an otter who grew up there, goes back over spring break to work on a college project and see his childhood friends.
+Echo é uma cidade pequena e isolada no deserto do sudoeste dos Estados Unidos. Chase, uma lontra que cresceu lá, volta nas férias de primavera para fazer um trabalho da faculdade e rever os amigos de infância.
 
-The reunion stirs up memories the group would rather leave alone. As old wounds reopen, the town starts to change around them, and it gets harder to tell fear from what is real.
+O reencontro mexe com lembranças que o grupo preferia deixar quietas. Enquanto as velhas mágoas voltam, a cidade começa a mudar em volta deles, e fica cada vez mais difícil separar o medo do que é real.
 
-It is a psychological horror story about friendship, guilt and memory. It takes its time, lets you know each of them, and changes a lot with the route you choose.
+É um terror psicológico sobre amizade, culpa e memória. A história avança devagar, dá tempo de conhecer cada um e muda bastante conforme a rota escolhida.
 
-| Game details | |
+| Ficha técnica | |
 | :-- | :-- |
-| **Developer** | [Echo Project](https://echoproject.itch.io) |
-| **Genre** | Visual novel, psychological horror, drama, mystery |
-| **Game platforms** | Windows, macOS, Linux and Android |
-| **Engine** | Ren'Py |
-| **Original language** | English |
-| **Translated version** | 1.01 |
-| **Age rating** | 18+ |
-| **Where to get it** | [Official itch.io page](https://echoproject.itch.io/echo) |
+| **Desenvolvedora** | [Echo Project](https://echoproject.itch.io) |
+| **Gênero** | Visual novel, terror psicológico, drama, mistério |
+| **Plataformas do jogo** | Windows, macOS, Linux e Android |
+| **Motor** | Ren'Py |
+| **Idioma original** | Inglês |
+| **Versão traduzida** | 1.01 |
+| **Classificação** | 18 anos |
+| **Onde baixar** | [Página oficial no itch.io](https://echoproject.itch.io/echo) |
 
 > [!WARNING]
-> **For players aged 18 and over.** The game has violence, torture, drug use and harsh language. If this is not a good time for you, leave it for later.
+> **Conteúdo para maiores de 18 anos.** O jogo tem violência, tortura, uso de drogas e linguagem pesada. Se não estiver em um bom momento, deixe para depois.
 
-## Routes
+## Rotas
 
-The story opens with a shared introduction and splits into five routes, one for each of Chase's friends. Side stories round out the game.
+A história começa com uma introdução comum e se divide em cinco rotas, uma para cada amigo de Chase. As histórias extras completam o jogo.
 
-<img width="100%" alt="Introduction, Carl, Leo, TJ, Flynn and Jenna routes" src="./assets/rotas.png">
+<img width="100%" alt="Prólogo e rotas do Carl, Leo, TJ, Flynn e Jenna" src="./assets/rotas.png">
 
-## Characters
+## Personagens
 
-| Character | Species | Who they are |
+| Personagem | Espécie | Quem é |
 | :-- | :-- | :-- |
-| **Chase** | Otter | The protagonist. A journalism student who returns to Echo for a college project |
-| **Carl** | Ram | A childhood friend who still lives in Echo, in his family's big house |
-| **Leo** | Wolf | One of Chase's first friends, with whom he has an unresolved past |
-| **TJ** | Lynx | The gentlest of the group, the one the others tend to protect |
-| **Flynn** | Gila monster | Blunt, with no patience for pretending everything is fine |
-| **Jenna** | Fennec fox | The level head of the group and one of Chase's first friends |
+| **Chase** | Lontra | O protagonista. Estuda jornalismo e volta a Echo para um trabalho da faculdade |
+| **Carl** | Carneiro | Amigo de infância que continua em Echo, na casa grande da família |
+| **Leo** | Lobo | Um dos primeiros amigos de Chase, com quem tem um passado mal resolvido |
+| **TJ** | Lince | O mais gentil do grupo, que os outros costumam proteger |
+| **Flynn** | Monstro-de-gila | Direto e sem paciência para fingir que está tudo bem |
+| **Jenna** | Feneco | A cabeça fria da turma e uma das primeiras amigas de Chase |
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
-## Translation progress
+## Progresso da tradução
 
 <!-- PROJECTS -->
 
 ### Echo
 
-<img width="100%" alt="Echo: 100% translated" src="./assets/progress/echo-en.svg">
+<img width="100%" alt="Echo: 100% traduzido" src="./assets/progress/echo-pt.svg">
 
-[Get the original game](https://echoproject.itch.io/echo) · Game version 1.01 · Updated on December 24, 2026
+[Pegar o jogo original](https://echoproject.itch.io/echo) · Versão 1.01 do jogo · Atualizado em 24/12/2026
 
-<img width="100%" alt="Chase (Intro): 100% translated. TJ: 100% translated. Carl: 100% translated. Leo: 100% translated. Jenna: 100% translated. Flynn: 100% translated. Side Stories: 100% translated" src="./assets/progress/echo-routes-en.svg">
+<img width="100%" alt="Chase (Intro): 100% traduzido. TJ: 100% traduzido. Carl: 100% traduzido. Leo: 100% traduzido. Jenna: 100% traduzido. Flynn: 100% traduzido. Side Stories: 100% traduzido" src="./assets/progress/echo-routes-pt.svg">
 
-#### Every route, part by part
+#### Todas as rotas, parte por parte
 
 <details>
-<summary><b>Chase (Intro)</b> · 100% · Translated</summary>
+<summary><b>Chase (Intro)</b> · 100% · Traduzida</summary>
 
-| Part | To go | Translated | Text by |
+| Parte | Faltam | Traduzido | Texto |
 | :-- | --: | :-- | :-- |
-| Saturday | 0 / 535 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Sunday | 0 / 684 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Monday | 0 / 202 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| **Whole route** | 0 / 1,421 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
+| Sábado | 0 / 535 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Domingo | 0 / 684 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Segunda | 0 / 202 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| **Rota inteira** | 0 / 1.421 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
 
 </details>
 
 <details>
-<summary><b>TJ</b> · 100% · Translated</summary>
+<summary><b>TJ</b> · 100% · Traduzida</summary>
 
-| Part | To go | Translated | Text by |
+| Parte | Faltam | Traduzido | Texto |
 | :-- | --: | :-- | :-- |
-| Monday | 0 / 223 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Tuesday | 0 / 597 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Wednesday | 0 / 958 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Thursday | 0 / 1,537 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Friday | 0 / 741 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Saturday | 0 / 1,597 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| **Whole route** | 0 / 5,653 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
+| Segunda | 0 / 223 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Terça | 0 / 597 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Quarta | 0 / 958 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Quinta | 0 / 1.537 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Sexta | 0 / 741 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Sábado | 0 / 1.597 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| **Rota inteira** | 0 / 5.653 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
 
 </details>
 
 <details>
-<summary><b>Carl</b> · 100% · Translated</summary>
+<summary><b>Carl</b> · 100% · Traduzida</summary>
 
-| Part | To go | Translated | Text by |
+| Parte | Faltam | Traduzido | Texto |
 | :-- | --: | :-- | :-- |
-| Monday | 0 / 135 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
-| Tuesday | 0 / 544 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Wednesday | 0 / 702 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Thursday | 0 / 456 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Friday | 0 / 158 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Saturday | 0 / 411 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Mansion 1 | 0 / 764 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Mansion 2 | 0 / 628 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Ending A | 0 / 2,309 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Ending B | 0 / 1,811 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| **Whole route** | 0 / 7,918 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
+| Segunda | 0 / 135 | ▰▰▰▰▰▰▰▰▰▰ 100% | Kurage Studio |
+| Terça | 0 / 544 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Quarta | 0 / 702 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Quinta | 0 / 456 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sexta | 0 / 158 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sábado | 0 / 411 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Mansão 1 | 0 / 764 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Mansão 2 | 0 / 628 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Final A | 0 / 2.309 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Final B | 0 / 1.811 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| **Rota inteira** | 0 / 7.918 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
 
 </details>
 
 <details>
-<summary><b>Leo</b> · 100% · Translated</summary>
+<summary><b>Leo</b> · 100% · Traduzida</summary>
 
-| Part | To go | Translated | Text by |
+| Parte | Faltam | Traduzido | Texto |
 | :-- | --: | :-- | :-- |
 | Leo | 0 / 659 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Wednesday | 0 / 688 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Thursday | 0 / 583 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Friday | 0 / 231 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Saturday A | 0 / 802 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Saturday B | 0 / 824 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Act 2 | 0 / 4,741 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| **Whole route** | 0 / 8,528 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
+| Quarta | 0 / 688 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Quinta | 0 / 583 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sexta | 0 / 231 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sábado A | 0 / 802 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sábado B | 0 / 824 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Ato 2 | 0 / 4.741 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| **Rota inteira** | 0 / 8.528 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
 
 </details>
 
 <details>
-<summary><b>Jenna</b> · 100% · Translated</summary>
+<summary><b>Jenna</b> · 100% · Traduzida</summary>
 
-| Part | To go | Translated | Text by |
+| Parte | Faltam | Traduzido | Texto |
 | :-- | --: | :-- | :-- |
-| Monday | 0 / 128 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Tuesday | 0 / 551 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Wednesday | 0 / 1,330 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Thursday | 0 / 1,222 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Friday | 0 / 3,916 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Sunday | 0 / 1,122 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Ending A / B | 0 / 1,397 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| **Whole route** | 0 / 9,666 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
+| Segunda | 0 / 128 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Terça | 0 / 551 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Quarta | 0 / 1.330 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Quinta | 0 / 1.222 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sexta | 0 / 3.916 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Domingo | 0 / 1.122 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Final A / B | 0 / 1.397 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| **Rota inteira** | 0 / 9.666 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
 
 </details>
 
 <details>
-<summary><b>Flynn</b> · 100% · Translated</summary>
+<summary><b>Flynn</b> · 100% · Traduzida</summary>
 
-| Part | To go | Translated | Text by |
+| Parte | Faltam | Traduzido | Texto |
 | :-- | --: | :-- | :-- |
-| Monday | 0 / 275 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Tuesday | 0 / 454 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Wednesday | 0 / 622 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Thursday | 0 / 2,559 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Friday | 0 / 1,546 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Saturday | 0 / 4,674 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| Sunday | 0 / 2,014 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| **Whole route** | 0 / 12,144 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
+| Segunda | 0 / 275 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Terça | 0 / 454 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Quarta | 0 / 622 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Quinta | 0 / 2.559 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sexta | 0 / 1.546 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Sábado | 0 / 4.674 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| Domingo | 0 / 2.014 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
+| **Rota inteira** | 0 / 12.144 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
 
 </details>
 
 <details>
-<summary><b>Side Stories</b> · 100% · Translated</summary>
+<summary><b>Side Stories</b> · 100% · Traduzida</summary>
 
-| Part | To go | Translated | Text by |
+| Parte | Faltam | Traduzido | Texto |
 | :-- | --: | :-- | :-- |
 | Date | 0 / 174 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
 | Runaway | 0 / 385 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
@@ -182,110 +184,110 @@ The story opens with a shared introduction and splits into five routes, one for 
 | Party | 0 / 351 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
 | Metaphor | 0 / 99 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
 | Trip | 0 / 229 | ▰▰▰▰▰▰▰▰▰▰ 100% | Nullfang |
-| **Whole route** | 0 / 1,728 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
+| **Rota inteira** | 0 / 1.728 | ▰▰▰▰▰▰▰▰▰▰ 100% |  |
 
 </details>
 
 <details>
-<summary><b>Images</b> · 96%</summary>
+<summary><b>Imagens</b> · 96%</summary>
 
-| Type | To go | Translated |
+| Tipo | Faltam | Traduzido |
 | :-- | --: | :-- |
-| Images | 4 / 113 | ▰▰▰▰▰▰▰▰▰▱ 96% |
+| Imagens | 4 / 113 | ▰▰▰▰▰▰▰▰▰▱ 96% |
 
 </details>
 
-#### Credits
+#### Créditos
 
-Complete Brazilian Portuguese translation of Echo. The Intro, TJ's route from Monday to Friday, the start of Carl's route (Monday) and the images use the work of [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR) (Heruzinyo, Jenna, liamsdk, RyanVordek and mementos), under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license, with changes. Nullfang translated all the other routes.
+Tradução completa de Echo para português brasileiro. A Intro, a rota do TJ de segunda a sexta, o início da rota do Carl (segunda) e as imagens usam o trabalho da [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR) (Heruzinyo, Jenna, liamsdk, RyanVordek e mementos), sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br), com alterações. As demais rotas foram traduzidas pela Nullfang.
 
 <!-- /PROJECTS -->
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
-## Installation
+## Instalação
 
 ### Android
 
-**[Download the APK (766 MB)](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk)**
+**[Baixar o APK (766 MB)](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk)**
 
-1. Uninstall any copy of Echo you already have on your phone. This may erase your progress.
-2. Download the file from the link above.
-3. Open the file and allow the installation.
+1. Desinstale o Echo que você já tiver no celular. Isso pode apagar o seu progresso.
+2. Baixe o arquivo pelo link acima.
+3. Abra o arquivo e permita a instalação.
 
 ### PC
 
-There is no download yet. When it is out, you will need the original game, **version 1.01**, from the [official page](https://echoproject.itch.io/echo).
+Ainda não tem download. Quando sair, você vai precisar do jogo original, na **versão 1.01**, baixado na [página oficial](https://echoproject.itch.io/echo).
 
 > [!TIP]
-> To get notified, click **Watch** at the top of the page, choose **Custom** and tick **Releases**.
+> Para ser avisado, clique em **Watch** no topo da página, escolha **Custom** e marque **Releases**.
 
-## Questions
+## Dúvidas
 
 <details>
-<summary><b>Is this translation official?</b></summary>
+<summary><b>A tradução é oficial?</b></summary>
 <br>
 
-No. It is a fan project with no ties to Echo Project.
+Não. É um projeto de fã, sem ligação com o Echo Project.
 
 </details>
 
 <details>
-<summary><b>Is the whole game translated?</b></summary>
+<summary><b>O jogo inteiro está traduzido?</b></summary>
 <br>
 
-The text of every route and side story is translated. A small part of the images is left, as the [progress](#translation-progress) shows.
+O texto de todas as rotas e das histórias extras está traduzido. Falta uma pequena parte das imagens, como mostra o [progresso](#progresso-da-tradução).
 
 </details>
 
 <details>
-<summary><b>When is the patch out?</b></summary>
+<summary><b>Quando sai o patch?</b></summary>
 <br>
 
-The Android version is [out now](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk). There is no date for PC yet.
+A versão para Android [já saiu](https://github.com/mussolini-dev/nullfang-studio/releases/download/v1.0/Echo.1.01.PTBR.apk). A de PC ainda não tem data.
 
 </details>
 
 <details>
-<summary><b>Do I need the original game?</b></summary>
+<summary><b>Preciso do jogo original?</b></summary>
 <br>
 
-On Android, no. On PC, yes, version 1.01, from the [official page](https://echoproject.itch.io/echo).
+No Android, não. No PC, sim, na versão 1.01, baixado na [página oficial](https://echoproject.itch.io/echo).
 
 </details>
 
 <details>
-<summary><b>Who translated each part?</b></summary>
+<summary><b>Quem traduziu cada parte?</b></summary>
 <br>
 
-The table for each route has a **Text by** column with the name of the group. Part of the work is by [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR), used under their license.
+As tabelas de cada rota têm uma coluna **Texto** com o nome do grupo. Parte do trabalho é da [Kurage Studio](https://github.com/Heruzinyo/EchoPTBR), usado sob a licença deles.
 
 </details>
 
 <details>
-<summary><b>How do I support the creators?</b></summary>
+<summary><b>Como apoio quem criou o jogo?</b></summary>
 <br>
 
-Through the [Echo Project Patreon](https://www.patreon.com/EchoGame).
+Pelo [Patreon do Echo Project](https://www.patreon.com/EchoGame).
 
 </details>
 
 <img width="100%" alt="" src="./assets/teeth.svg">
 
-## Members
+## Membros
 
-| Member | Role |
+| Membro | Função |
 | :-- | :-- |
-| [Mussolini](https://github.com/mussolini-dev) | Founder. Direction and localization |
+| [Mussolini](https://github.com/mussolini-dev) | Fundador. Direção e localização |
 
-## Help out
+## Como ajudar
 
-- **Found a mistake?** [Open an issue](https://github.com/mussolini-dev/nullfang-studio/issues/new) with the route, the line and a screenshot if you have one.
-- **Want to proofread?** Open an issue about your experience and the routes you have played.
-- **Want more people to find it?** Leave a star on the repository.
+- **Achou um erro?** [Abra uma issue](https://github.com/mussolini-dev/nullfang-studio/issues/new) com a rota, a frase e um print, se tiver.
+- **Quer revisar?** Abra uma issue contando sua experiência e quais rotas você já jogou.
+- **Quer que mais gente encontre?** Deixe uma estrela no repositório.
 
-## Rights
+## Direitos
 
-**Echo**, its characters, its story and its art belong to [Echo Project](https://echoproject.itch.io). This is a non-profit fan translation.
+**Echo**, seus personagens, sua história e sua arte pertencem ao [Echo Project](https://echoproject.itch.io). Esta é uma tradução de fã, sem fins lucrativos.
 
-The parts by Kurage Studio are under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license. The images in [Routes](#routes) are from the game, by Echo Project.
+As partes da Kurage Studio seguem a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). As imagens da seção [Rotas](#rotas) são do jogo e pertencem ao Echo Project.
