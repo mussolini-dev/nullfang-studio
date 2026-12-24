@@ -80,14 +80,33 @@ nav a:hover,nav a[aria-current]{border-color:var(--bite)}
 .proj svg{display:block;width:100%;background:#0B090C}
 .proj p{margin-top:16px;max-width:60ch}
 .tag{display:inline-block;background:var(--void);color:var(--bone);font-weight:700;font-size:15px;padding:4px 12px;margin-bottom:16px}
+.vn{margin-top:32px}
+.vn .top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:0 32px}
+.vn .big{font:400 clamp(44px,8vw,84px)/1.08 Anton,Impact,sans-serif}
+.vn>p{margin-top:12px;font-weight:700}
+.routes{background:var(--void);color:var(--bone);margin-top:24px;padding:8px clamp(16px,3vw,32px)}
+.routes details{border-top:2px solid var(--ash)}
+.routes details:first-child{border:0}
+.routes summary{cursor:pointer;list-style:none;padding-block:20px}
+.routes summary::-webkit-details-marker{display:none}
+.routes summary:focus-visible{outline:3px solid var(--bone)}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px}
+.row b{font:400 28px/1.2 Anton,Impact,sans-serif}
+.row small{font-size:16px;color:#A79FAE}
+.fangs{--m:conic-gradient(from -20deg at 50% 100%,#000 40deg,#0000 0) 0 0/22px 100%;height:22px;margin-top:8px;background:linear-gradient(var(--bite),var(--bite)) 0 0/var(--p) 100% no-repeat var(--ash);-webkit-mask:var(--m);mask:var(--m)}
+.vn .credit{font-weight:500;max-width:62ch;margin-top:24px}
+.routes table{width:100%;border-collapse:collapse;margin-bottom:24px;font-variant-numeric:tabular-nums}
+@media(max-width:480px){.routes table{font-size:15px}}
+.routes th,.routes td{text-align:right;padding:8px 0 8px 12px;border-top:1px solid var(--ash)}
+.routes th:first-child,.routes td:first-child{text-align:left;padding-left:0}
 #v-projects{background:var(--bite);color:var(--void)}
 #v-projects h3{font-size:clamp(44px,8vw,84px)}
 @media(max-width:720px){.proj{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="view" id="v-projects"><div class="in">
 <h2>Projects</h2>
-<!-- PROJECTS: copy one <article> to add a project -->
-<p style="margin-top:20px;font-size:21px;max-width:34em">No translations announced yet. The first one will show up here.</p>
+<!-- PROJECTS: filled in from projects.json -->
+<div id="projects-list"><p style="margin-top:20px;font-size:21px;max-width:34em">No translations announced yet. The first one will show up here.</p></div>
 </div></section>
 
 <section class="view" id="v-guides" style="background:var(--ash)"><div class="in">
@@ -151,6 +170,55 @@ const show = () => {
 };
 addEventListener('hashchange', show);
 show();
+}
+{
+// Same numbers as the README: both come from projects.json
+const add = list => ['lines', 'translated'].map(k => list.reduce((n, p) => n + p[k], 0));
+const pct = (n, all) => all ? Math.floor(n * 100 / all) : 0;
+const num = n => n.toLocaleString('en');
+const el = (tag, props = {}, ...kids) => {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...kids);
+  return e;
+};
+const bar = (cls, n, all) => {
+  const e = el('div', { className: cls });
+  e.style.setProperty('--p', (all ? n * 100 / all : 0) + '%');
+  return e;
+};
+const state = (all, t) => !t ? 'Not started' : t < all ? 'Translating' : 'Translated';
+// Turns [text](address) into a link
+const rich = text => text.split(/(\[[^\]]+\]\([^)]+\))/).map(x => {
+  const m = x.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+  return m ? el('a', { href: m[2], textContent: m[1] }) : x;
+});
+const route = r => {
+  const parts = r.parts || [r], [all, t] = add(parts);
+  const cells = (tag, list) => el('tr', {}, ...list.map(x => el(tag, { textContent: x })));
+  return el('details', {},
+    el('summary', {},
+      el('div', { className: 'row' }, el('b', { textContent: r.name }), el('b', { textContent: pct(t, all) + '%' })),
+      bar('fangs', t, all),
+      el('div', { className: 'row' },
+        el('small', { textContent: `${state(all, t)} · ${num(all - t)} lines to go` }),
+        el('small', { textContent: 'Text by: ' + [...new Set(parts.map(p => p.source).filter(Boolean))].join(' and ') }))),
+    el('table', {}, el('thead', {}, cells('th', ['Part', 'To go', 'Translated', 'Text by'])),
+      el('tbody', {}, ...parts.map(p => cells('td', [p.name, num(p.lines - p.translated), pct(p.translated, p.lines) + '%', p.source || ''])))));
+};
+fetch('projects.json').then(r => r.json()).then(({ projects }) => {
+  if (!projects.length) return;
+  document.getElementById('projects-list').replaceChildren(...projects.map(p => {
+    const [all, t] = add(p.routes.flatMap(x => x.parts || [x]));
+    const links = el('p', {}, `${num(all - t)} of ${num(all)} lines to go`);
+    if (p.art) { const [n, done] = add(p.art); links.append(` · ${done} of ${num(n)} images`); }
+    if (p.game) links.append(' · ', el('a', { href: p.game, textContent: 'Original game' }));
+    if (p.download) links.append(' · ', el('a', { href: p.download, textContent: 'Download the patch' }));
+    return el('article', { className: 'vn' },
+      el('div', { className: 'top' }, el('h3', { textContent: p.title }), el('span', { className: 'big', textContent: pct(t, all) + '%' })),
+      links, el('div', { className: 'routes' }, ...p.routes.map(route)),
+      ...(p.credit ? [el('p', { className: 'credit' }, ...rich(p.credit.en))] : []));
+  }));
+}).catch(() => {});
 }
 </script>
 </body>
