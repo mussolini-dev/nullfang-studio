@@ -1,4 +1,4 @@
-name: Atualizar progresso
+name: Update progress
 
 on:
   push:
@@ -10,16 +10,15 @@ permissions:
   contents: write
 
 jobs:
-  progresso:
+  progress:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/progress.py
       - run: |
-          git add assets/progresso.svg
+          git add -A README.md README.pt-BR.md assets
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Atualiza o progresso da tradução"
-          git pull --rebase
+          git commit -m "Update translation progress"
           git push
